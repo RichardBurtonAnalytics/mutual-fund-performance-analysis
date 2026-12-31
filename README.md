@@ -68,6 +68,38 @@ The AI boom market analysis covers October 2022 through September 2026.
 - Developed financial visualizations using Python.
 - Interpreted market trends and their implications for active fund performance.
 
+
+## Python Source Code
+
+[View Market Analysis Python Script](02_market.py)
+
+The Python script performs:
+
+- Historical market return analysis
+- Cumulative return calculations
+- Market drawdown analysis
+- Technology-sector performance comparisons
+- Financial data validation
+- Chart generation and CSV report exports
+
+### How to Run the Analysis
+
+Install the required Python libraries:
+
+```bash
+pip install pandas matplotlib pyarrow
+```
+
+The script requires the cleaned `fund_month.parquet` dataset from the original group project, placed in `data/clean/`.
+
+Run the following command from the repository root:
+
+```bash
+python 02_market.py
+```
+
+The analysis generates market statistics, CSV tables and financial visualizations.
+
 ## Conclusion
 
 Technology exposure played an important role in benchmark-relative performance. The team found limited evidence of consistent risk-adjusted active fund outperformance across both eras.
