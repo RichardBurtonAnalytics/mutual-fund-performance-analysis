@@ -41,6 +41,25 @@ The team analyzed 144,114 fund-month observations and over 3 million fund-day ob
 
 The AI boom market analysis covers October 2022 through September 2026.
 
+## Market Analysis Visualizations
+
+### 1. Dot-Com Era Cumulative Returns (1995–2002)
+
+![Dot-Com Cumulative Returns](dotcom_cumulative.PNG)
+
+### 2. Dot-Com Era Market Drawdown
+
+![Dot-Com Market Drawdown](dotcom_drawdown.PNG)
+
+### 3. AI Era Cumulative Returns (2022–2026)
+
+![AI Era Cumulative Returns](ai_cumulative.PNG)
+
+### 4. AI Era Market Drawdown
+
+![AI Era Market Drawdown](ai_drawdown.PNG)
+
+
 ## My Individual Contributions
 
 - Analyzed historical stock market performance.
