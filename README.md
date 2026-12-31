@@ -45,7 +45,7 @@ The AI boom market analysis covers October 2022 through September 2026.
 
 ### 1. Dot-Com Era Cumulative Returns (1995–2002)
 
-![Dot-Com Cumulative Returns](dotcom_cumulative.PNG)
+![Dot-Com Cumulative Returns](dotcom-cumulative.PNG)
 
 ### 2. Dot-Com Era Market Drawdown
 
