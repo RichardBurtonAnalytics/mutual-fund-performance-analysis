@@ -108,6 +108,11 @@ Technology exposure played an important role in benchmark-relative performance. 
 
 The research is subject to survivorship bias, an imperfect technology-sector proxy, and limited statistical evidence for the AI era.
 
+## Full Research Report
+
+The complete academic research report includes the methodology, statistical analysis, findings, and conclusions from our collaborative research project at Baruch College.
+
+[View Final Research Report (PDF)](ECO%203630%20Final%20EDA%20Project%20Report%20.pdf)
 ## Original Group Project
 
 This repository showcases my individual contributions to a collaborative academic research project.
